@@ -1,0 +1,21 @@
+name: FrostlineGuard
+version: 0.1.0
+main: dev.fabricextension.frostline.guard.FrostlineGuardPlugin
+api-version: '1.21'
+authors: [flytomaru]
+description: Conservative movement and reach checks with staff alerts and a private violation log.
+permissions:
+  frostlineguard.alert:
+    description: Receive anti-cheat alerts.
+    default: op
+  frostlineguard.bypass:
+    description: Exempt a player from FrostlineGuard checks.
+    default: false
+  frostlineguard.admin:
+    description: Reload FrostlineGuard configuration.
+    default: op
+commands:
+  frostlineguard:
+    description: FrostlineGuard administration.
+    usage: /frostlineguard reload
+    permission: frostlineguard.admin

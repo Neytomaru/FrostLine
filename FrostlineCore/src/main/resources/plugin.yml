@@ -1,0 +1,34 @@
+name: FrostlineCore
+version: 0.1.0
+main: dev.fabricextension.frostline.core.FrostlineCorePlugin
+api-version: '1.21'
+authors: [flytomaru]
+description: Server rules, warnings, and player ban management.
+permissions:
+  frostlinecore.rules:
+    description: View server rules.
+    default: true
+  frostlinecore.moderate:
+    description: Warn, ban, and unban players.
+    default: op
+commands:
+  frules:
+    description: Show the server rules.
+    usage: /frules [chat]
+    permission: frostlinecore.rules
+  fwarn:
+    description: Add a warning to a player.
+    usage: /fwarn <player> <reason>
+    permission: frostlinecore.moderate
+  fwarnings:
+    description: List stored warnings for a player.
+    usage: /fwarnings <player>
+    permission: frostlinecore.moderate
+  fban:
+    description: Ban a player, optionally for a duration such as 2h or 3d.
+    usage: /fban <player> [duration] <reason>
+    permission: frostlinecore.moderate
+  funban:
+    description: Remove a player ban.
+    usage: /funban <player>
+    permission: frostlinecore.moderate

@@ -1,0 +1,32 @@
+checks:
+  movement:
+    enabled: true
+    max-blocks-per-tick: 0.62
+    violation-points: 1.0
+  hover:
+    enabled: true
+    samples-required: 4
+    min-horizontal-distance: 1.25
+    violation-points: 2.0
+  reach:
+    enabled: true
+    max-reach: 4.35
+    cancel-over-reach: 6.0
+    violation-points: 3.0
+  wall-hit:
+    enabled: true
+    permanent-ban: true
+    violation-points: 6.0
+  swing-rate:
+    enabled: true
+    window-seconds: 3
+    max-per-second: 24.0
+    violation-points: 2.0
+alerts:
+  notify-at-points: 6.0
+  cooldown-seconds: 5
+  decay-per-minute: 1.0
+  include-player-location: false
+logging:
+  file: true
+  console: false
